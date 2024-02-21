@@ -15,6 +15,7 @@ When using KVM/QEMU virtualization, I want the ability to automate the creation 
 1. There must be a total of 3 snapshots at all times
 2. Upon the creation of a 4th snapshot, the oldest snapshot must be merged back into the base disk image
 3. If AppArmor is installed, it must be temporary disabled for the virtual machine so that libvirt can create the snapshot and perform the merge back
+4. A log must be produced to document the snapshot creation and blockcommit merge
 
 # References
 * [libvirt: External Snapshot management](https://wiki.libvirt.org/I_created_an_external_snapshot_but_libvirt_will_not_let_me_delete_or_revert_to_it.html)
