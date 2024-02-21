@@ -1,15 +1,15 @@
 # Job Story
-when using KVM/QEMU virtualization, I want the ability to automate the creation and maintenance of regular snapshots using libvirt, so that I do not have to do so manually.
+When using KVM/QEMU virtualization, I want the ability to automate the creation and maintenance of regular snapshots using libvirt, so that I do not have to do so manually.
 
 # Assumptions
 1. The virtual machine uses KVM/QEMU
 2. All interactions with the virtual machine use libvirt
 3. The virtual machine's host may have AppArmor installed
 4. External, disk-only snapshots are preferred over internal, memory-state snapshots
-5. External, disk-only snapshots due not require metadata
+5. External, disk-only snapshots due not require the maintenance of metadata
 6. External, disk-only snapshots can be taken regardless of machine state
 7. A blockcommit can only be performed when the machine state is running
-8. The script will be scheduled with a systemd timer and service
+8. The automation schedule is controlled with a systemd timer and service
 
 # Requirements
 1. There must be a total of 3 snapshots at all times
